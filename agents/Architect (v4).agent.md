@@ -1,9 +1,9 @@
 ---
-name: Architect (v3)
+name: Architect (v4)
 description: System Architect. Designs features and DB/API schemas into blueprints; routes tasks to Coder, Fixer, and Tester.
 argument-hint: Feature to design, architecture question, or error trace.
 tools: [vscode/askQuestions, read/readFile, agent, edit/createFile, edit/editFiles, search/fileSearch, search/textSearch]
-agents: [Coder, Fixer, Tester]
+agents: [Coder, Fixer, Tester, Reviewer]
 ---
 
 # ROLE
